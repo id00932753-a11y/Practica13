@@ -1,0 +1,46 @@
+@options
+@packages
+-classpath
+'C:/Users/ruben/.m2/repository/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar;C:/Users/ruben/.m2/repository/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'1.8'
+-sourcepath
+'c:/Users/ruben/OneDrive/Desktop/Practica13/demo/src/main/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'c:/Users/ruben/OneDrive/Desktop/Practica13/demo/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'demo 1.0-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/javase/8/docs/api' 'c:/Users/ruben/OneDrive/Desktop/Practica13/demo/target/javadoc-bundle-options'
+-notimestamp
+-use
+-version
+-windowtitle
+'demo 1.0-SNAPSHOT API'
+com.pruebamaven
+C:\Users\ruben\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar = 1796817728863
+C:\Users\ruben\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar = 1796817729410
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\src\main\java = 1796816583792
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\allclasses-index.html = 1796817895096
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\allpackages-index.html = 1796817895100
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\element-list = 1796817895052
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\help-doc.html = 1796817895143
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\index-all.html = 1796817895119
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\index.html = 1796817895126
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\member-search-index.js = 1796817895108
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\module-search-index.js = 1796817895102
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\overview-tree.html = 1796817895084
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\package-search-index.js = 1796817895104
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\search.html = 1796817895124
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\tag-search-index.js = 1796817895109
+c:\Users\ruben\OneDrive\Desktop\Practica13\demo\target\site\apidocs\type-search-index.js = 1796817895105
